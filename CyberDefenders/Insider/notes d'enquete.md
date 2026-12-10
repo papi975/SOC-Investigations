@@ -33,3 +33,19 @@
 **Interprétation.** Ce fichier est vide donc il ne contient aucune requete mais il ne prouve pas qu'il n' y a jamais eu d'activite .
 
 **Retour sur la méthode.** Envoyer une preuve à un service en ligne peut la divulguer à des tiers. À l’avenir, je calcule les empreintes en local.
+
+
+## Q3. Quel fichier a été téléchargé ?
+**Hypothèse.** Un outil téléchargé devrait se trouver dans le dossier des téléchargements de l’utilisateur.
+**Démarche.** J’ai examiné le dossier des téléchargements du compte root.
+**Observation.** Fichier trouvé : mimikatz_trunk.zip
+**Limite.** Sa présence ne prouve pas qu’il a été ouvert ou exécuté.
+
+## Q4. Quel fichier « super secret » a été créé ?
+**Hypothèse.** La création du fichier a pu laisser une trace dans l’historique des commandes.
+**Démarche.** J’ai consulté le fichier .bash_history.
+**Observation.** Une commande touch vise /root/Desktop/SuperSecretFile.txt.
+**Conclusion.** Une commande de création de ce fichier a été saisie depuis le compte root.
+**Limites.** L’historique ne prouve ni la réussite de la commande ni l’identité de la personne au clavier, et il n’est généralement pas horodaté. touch sur un fichier existant ne fait que mettre à jour ses dates.
+<img width="1919" height="1077" alt="image" src="https://github.com/user-attachments/assets/2636e651-b740-4596-8986-e07189df91f8" />
+
