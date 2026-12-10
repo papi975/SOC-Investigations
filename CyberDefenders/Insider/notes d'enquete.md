@@ -49,3 +49,14 @@
 **Limites.** L’historique ne prouve ni la réussite de la commande ni l’identité de la personne au clavier, et il n’est généralement pas horodaté. touch sur un fichier existant ne fait que mettre à jour ses dates.
 <img width="1919" height="1077" alt="image" src="https://github.com/user-attachments/assets/2636e651-b740-4596-8986-e07189df91f8" />
 
+## Q5. Quel programme a été utilisé sur le fichier ?
+**Démarche.** J’ai recherché dans .bash_history la commande visant ce fichier.
+**Observation.** Le programme est binwalk. Commande exacte : binwalk didyouthinkwedmakeiteasy.jpg 
+**Rôle de l’outil.** binwalk repère, et peut extraire, des données incluses dans un fichier.
+**Hypothèse.** L’utilisateur cherchait peut-être un contenu caché.
+**Limites.** L’historique ne montre ni le résultat de la commande ni l’intention.
+**Pistes.** Examiner le fichier visé et chercher un éventuel dossier d’extraction.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2a3e61af-732b-4428-81d1-8a1da0cda04b" />
+
+
