@@ -67,3 +67,36 @@
 **Observation.** access.log est vide. État de error.log : vide 
 **Conclusion.** Aucune trace d’exécution relevée dans les journaux examinés (réponse : 0).
 **Limite.** Des journaux vides peuvent aussi avoir été effacés.
+
+
+## Q8. Quel fichier prouve une attaque contre une autre machine ?
+**Piste examinée.** Script firstscript_fixed, dans Documents.
+**Observation.** Il affiche le dossier courant, la route par défaut et les connexions réseau filtrées sur « 80 ». Il se termine par un message mentionnant « Young ».
+**Conclusion.** Piste écartée pour la Q8 : aucune commande ne vise une autre machine.
+**Preuve retenue.** Image irZLAohL.jpeg
+**Observation.** Un terminal administrateur est ouvert, avec la commande « aylmao.exe run ».
+**Déduction.** Le .exe indique un système Windows, différent du Kali analysé. Il s’agit vraisemblablement de l’écran d’une autre machine.
+**Limites.** L’image seule n’établit ni l’auteur de la commande, ni la date, ni l’absence d’autorisation.
+**À recouper.** 22/03/2019 05:39:18
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/e92161eb-c80a-4a53-a82c-761ffd20331b" />
+
+
+## Q9. De qui Karen se moque-t-elle ?
+**Preuve.** Dernière ligne du script firstscript_fixed, dans Documents.
+**Observation.** « Heck yeah! I can write bash too Young »
+**Conclusion.** Le message vise une personne nommée Young.
+**Limite.** Le script n’indique pas à lui seul qui l’a écrit.
+
+## Q10. Quel utilisateur a exécuté su pour obtenir root ?
+**Source.** /var/log/auth.log
+**Observation.** Le compte postgres passe à root avec su. Date et heure : 11:26:22
+**Analyse.** Il est inhabituel qu’un compte de service obtienne les droits root.
+**Limite.** Le journal identifie un compte, pas la personne qui l’utilisait.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/4b3dc475-32f3-47b8-b2c9-e3607339e804" />
+
+## Q11. D’après l’historique, quel est le répertoire de travail courant ?
+**Source.** .bash_history
+**Démarche.** J’ai suivi les changements de dossier (commandes cd) dans l’ordre.
+**Conclusion.** /root/Documents/myfirsthack/
+**Limite.** C’est une reconstitution : l’historique n’est généralement pas horodaté et peut mélanger plusieurs sessions ou être incomplet.
