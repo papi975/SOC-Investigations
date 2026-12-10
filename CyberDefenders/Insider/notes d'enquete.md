@@ -30,6 +30,6 @@
 
 
 
-**Interprétation.** Ce fichier est vide donc il ne contient aucune requete mais pas qu'il n' y a jamais eu d'activite .
+**Interprétation.** Ce fichier est vide donc il ne contient aucune requete mais il ne prouve pas qu'il n' y a jamais eu d'activite .
 
 **Retour sur la méthode.** Envoyer une preuve à un service en ligne peut la divulguer à des tiers. À l’avenir, je calcule les empreintes en local.
