@@ -59,4 +59,11 @@
 
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2a3e61af-732b-4428-81d1-8a1da0cda04b" />
 
+## Q6. Quel est le troisième objectif de la checklist ?
+**Observation.** Une checklist présente sur le bureau indique comme troisième objectif : « profit ».
+**Limite.** Elle suggère une intention, mais ne prouve ni son auteur ni un passage à l’acte.
 
+## Q7. Combien de fois Apache a-t-il été exécuté ?
+**Observation.** access.log est vide. État de error.log : vide 
+**Conclusion.** Aucune trace d’exécution relevée dans les journaux examinés (réponse : 0).
+**Limite.** Des journaux vides peuvent aussi avoir été effacés.
