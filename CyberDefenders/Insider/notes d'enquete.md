@@ -14,7 +14,7 @@
 
 **Limite.** Ce fichier se trouve dans les journaux d’installation : il décrit le système au moment où il a été installé.
 
-**Recoupement à faire (`/boot`).** _à compléter_
+
 
 ## Q2. Quelle est l’empreinte MD5 du fichier access.log d’Apache ?
 
