@@ -25,3 +25,11 @@
 
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/b7725655-3028-44b0-8887-dc4d5970db8e" />
 
+## Q4. Quelles adresses IP le courriel mentionne-t-il ?
+**Démarche.** Examen de la base du courrier avec CyberChef (extraction des adresses IP), puis lecture du contexte du message pour écarter le bruit.
+**Limites.** Le courriel est une déclaration : il n’établit pas que ces serveurs sont compromis. Le contenu extrait d’une base binaire peut être partiel.
+
+## Q5. Quel mot de passe prédéfini le script utilise-t-il ?
+**Hypothèse.** L’exécutable contient un script PowerShell encodé, lisible par analyse statique.
+**Démarche.** Extraction des chaînes (ASCII et UTF-16), recherche de « powershell », repérage de chaînes en Base64, décodage dans CyberChef .
+**Limites.** Analyse statique uniquement : le script n’a pas été exécuté, son comportement réel n’est pas vérifié.
